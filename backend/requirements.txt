@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+mcp
+google-genai
+python-dotenv
+openai
+nest_asyncio

@@ -1,0 +1,31 @@
+# General
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+backend/venv/
+backend/.venv/
+backend/.env
+backend/org_chart.db
+backend/uvicorn_debug.log
+
+# Frontend
+**/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
